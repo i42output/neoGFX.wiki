@@ -11,3 +11,7 @@ Initial design goals will be:
 4. for compiled binaries to be as small as possible with no huge redistributables (after all this is not Qt)
 
 3rd party libraries used include: OpenGL (via SDL), SDL, FreeType, HarfBuzz.
+
+Screenshot of current progress demonstrating implemented functionality:
+
+![](http://neogfx.org/temp/sort_column_cropped.png)
