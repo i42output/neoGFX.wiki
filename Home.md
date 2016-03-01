@@ -1,7 +1,7 @@
-# neogfx Cross-Platform C++ GUI Library -- Coming Soon
+# neogfx Cross-Platform C++ GUI/Game Library -- Coming Soon
 
 ## Introduction
-neogfx is a cross-platform C++ GUI/Game library supporting any platform supported by the SDL library. Initial v1.0 releases will be for Windows and Linux desktop.
+neogfx is a cross-platform C++ GUI/game library supporting any platform supported by the SDL library. Initial v1.0 releases will be for Windows and Linux desktop.
 
 Initial design goals will be:
 
