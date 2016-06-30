@@ -14,4 +14,4 @@ Initial design goals will be:
 
 Screenshot of current progress demonstrating implemented functionality:
 
-![](http://neogfx.org/temp/sort_column_cropped.png)
+![](http://neogfx.org/temp/colour_picker_finished.png)
